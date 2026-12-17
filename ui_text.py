@@ -10,14 +10,14 @@ TEXT = {
         "zh": "自動讀取旅客負評，找出需要處理的商家，並告訴對的團隊該做什麼。",
     },
     "hero": {
-        "en": "Latest period <b>{latest}</b>: <b>{n_int}</b> merchant(s) need intervention and <b>{n_watch}</b> are on watch. "
-              "{n_neg:,} negative reviews were read in {secs} and {auto:.0%} were routed without a person.",
-        "zh": "最新一期 <b>{latest}</b>：<b>{n_int}</b> 家商家需要介入，<b>{n_watch}</b> 家列入觀察。"
-              "共讀取 {n_neg:,} 則負評，耗時{secs}，其中 {auto:.0%} 不需人工即完成分派。",
+        "en": "<b>{n_int}</b> merchant(s) need intervention and <b>{n_watch}</b> are on watch. "
+              "{n_neg:,} negative reviews were read and {auto:.0%} were routed without a person.",
+        "zh": "<b>{n_int}</b> 家商家需要介入，<b>{n_watch}</b> 家列入觀察。"
+              "共讀取 {n_neg:,} 則負評，其中 {auto:.0%} 不需人工即完成分派。",
     },
     "hero_none": {
-        "en": "Latest period <b>{latest}</b>: no merchants flagged. {n_neg:,} negative reviews read in {secs}.",
-        "zh": "最新一期 <b>{latest}</b>：沒有需要處理的商家。共讀取 {n_neg:,} 則負評，耗時{secs}。",
+        "en": "No merchants flagged. {n_neg:,} negative reviews read.",
+        "zh": "沒有需要處理的商家。共讀取 {n_neg:,} 則負評。",
     },
     "sample_note": {
         "en": "Demo data: invented merchants and reviews. Upload your own CSV in the sidebar (›).",

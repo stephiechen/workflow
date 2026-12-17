@@ -27,7 +27,7 @@ With the built-in experiences sample (2,213 reviews, 25 merchants, June–Novemb
 
 ## Weekly report (runs by itself)
 
-`report.py` runs the same workflow without the web app, so nobody has to open the app to find out which merchants need attention. A GitHub Actions schedule (`.github/workflows/weekly-report.yml`) runs it every Monday at 08:37 Taipei time and:
+`report.py` runs the same workflow without the web app, so nobody has to open the app to find out which merchants need attention. A GitHub Actions schedule (`.github/workflows/weekly-report.yml`) runs it every Monday at 08:00 Taipei time and:
 
 - shows the full report on the run's page (**Actions** tab → *Weekly review triage report*)
 - saves it to `reports/` (`latest.md` plus one file per run), so there is a history
