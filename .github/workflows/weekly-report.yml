@@ -1,0 +1,64 @@
+# Runs the review triage workflow every Monday and publishes the report:
+#  - on the run's page (Actions tab → this workflow → a run)
+#  - as a file in reports/ (committed back to the repository)
+#  - by Slack and/or email, if the matching secrets are set
+#
+# Secrets (Settings → Secrets and variables → Actions), all optional:
+#   SLACK_WEBHOOK_URL
+#   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, REPORT_TO
+#   ANTHROPIC_API_KEY, REVIEWS_CSV_URL, MERCHANTS_CSV_URL
+name: Weekly review triage report
+
+on:
+  schedule:
+    - cron: "37 0 * * 1"   # Mondays 00:37 UTC = 08:37 in Taipei
+  workflow_dispatch: {}      # "Run workflow" button for a run on demand
+
+permissions:
+  contents: write            # to commit the report
+
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Build and send the report
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REVIEWS_CSV_URL: ${{ secrets.REVIEWS_CSV_URL }}
+          MERCHANTS_CSV_URL: ${{ secrets.MERCHANTS_CSV_URL }}
+        run: python report.py
+
+      - name: Commit the report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/
+          if git diff --cached --quiet; then
+            echo "No new report to commit."
+          else
+            # [skip render] keeps Render from redeploying the web app for a report-only commit.
+            git commit -m "Weekly report $(date -u +%F) [skip render]"
+            git push
+          fi
