@@ -1,0 +1,313 @@
+id,label
+E0007,Guide & instructor
+E0008,Not as described
+E0009,Meeting point & pickup
+E0010,Weather & cancellation
+E0011,Time slot & capacity
+E0022,Language
+E0030,Guide & instructor
+E0031,Time slot & capacity
+E0032,Price & value
+E0044,Time slot & capacity
+E0045,Meeting point & pickup
+E0046,Meeting point & pickup
+E0047,Meeting point & pickup
+E0048,Meeting point & pickup
+E0049,Weather & cancellation
+E0050,Weather & cancellation
+E0051,Weather & cancellation
+E0052,Weather & cancellation
+E0053,Weather & cancellation
+E0067,Time slot & capacity
+E0068,Meeting point & pickup
+E0069,Meeting point & pickup
+E0070,Meeting point & pickup
+E0071,Meeting point & pickup
+E0072,Meeting point & pickup
+E0073,Meeting point & pickup
+E0074,Meeting point & pickup
+E0086,Booking & redemption
+E0087,Time slot & capacity
+E0088,Meeting point & pickup
+E0089,Meeting point & pickup
+E0090,Meeting point & pickup
+E0091,Meeting point & pickup
+E0092,Meeting point & pickup
+E0093,Meeting point & pickup
+E0094,Meeting point & pickup
+E0095,Meeting point & pickup
+E0096,Meeting point & pickup
+E0108,Weather & cancellation
+E0109,Meeting point & pickup
+E0110,Guide & instructor
+E0111,Price & value
+E0112,Not as described
+E0126,Weather & cancellation
+E0139,Price & value
+E0140,Not as described
+E0141,Meeting point & pickup
+E0156,Not as described
+E0157,Meeting point & pickup
+E0158,Weather & cancellation
+E0159,Weather & cancellation
+E0160,Weather & cancellation
+E0161,Weather & cancellation
+E0162,Weather & cancellation
+E0176,Weather & cancellation
+E0192,Time slot & capacity
+E0193,Guide & instructor
+E0205,Weather & cancellation
+E0218,Meeting point & pickup
+E0234,Price & value
+E0235,Price & value
+E0249,Not as described
+E0250,Meeting point & pickup
+E0251,Booking & redemption
+E0252,Guide & instructor
+E0253,Weather & cancellation
+E0254,Weather & cancellation
+E0255,Weather & cancellation
+E0256,Weather & cancellation
+E0257,Weather & cancellation
+E0267,Not as described
+E0268,Weather & cancellation
+E0269,Meeting point & pickup
+E0270,Time slot & capacity
+E0282,Weather & cancellation
+E0289,Not as described
+E0303,Not as described
+E0312,Language
+E0313,Weather & cancellation
+E0314,Weather & cancellation
+E0315,Weather & cancellation
+E0316,Weather & cancellation
+E0317,Weather & cancellation
+E0325,Price & value
+E0343,Time slot & capacity
+E0344,Time slot & capacity
+E0345,Time slot & capacity
+E0356,Not as described
+E0357,Booking & redemption
+E0371,Booking & redemption
+E0372,Booking & redemption
+E0373,Meeting point & pickup
+E0374,Time slot & capacity
+E0375,Weather & cancellation
+E0392,Safety concern
+E0393,Meeting point & pickup
+E0434,Price & value
+E0435,Price & value
+E0444,Guide & instructor
+E0482,Time slot & capacity
+E0487,Time slot & capacity
+E0488,Not as described
+E0496,Time slot & capacity
+E0502,Booking & redemption
+E0503,Price & value
+E0504,Not as described
+E0512,Guide & instructor
+E0521,Safety concern
+E0522,Safety concern
+E0530,Guide & instructor
+E0531,Safety concern
+E0532,Safety concern
+E0533,Safety concern
+E0548,Guide & instructor
+E0549,Meeting point & pickup
+E0559,Guide & instructor
+E0560,Meeting point & pickup
+E0576,Time slot & capacity
+E0589,Time slot & capacity
+E0590,Not as described
+E0600,Guide & instructor
+E0601,Meeting point & pickup
+E0615,Meeting point & pickup
+E0616,Meeting point & pickup
+E0652,Not as described
+E0666,Time slot & capacity
+E0678,Time slot & capacity
+E0679,Time slot & capacity
+E0680,Meeting point & pickup
+E0719,Price & value
+E0734,Language
+E0752,Weather & cancellation
+E0753,Booking & redemption
+E0793,Guide & instructor
+E0794,Time slot & capacity
+E0801,Meeting point & pickup
+E0810,Guide & instructor
+E0811,Guide & instructor
+E0818,Price & value
+E0846,Price & value
+E0863,Weather & cancellation
+E0864,Time slot & capacity
+E0883,Meeting point & pickup
+E0900,Meeting point & pickup
+E0901,Language
+E0902,Booking & redemption
+E0921,Price & value
+E0922,Guide & instructor
+E0923,Meeting point & pickup
+E0924,Price & value
+E0942,Price & value
+E0943,Not as described
+E0967,Guide & instructor
+E0968,Guide & instructor
+E0969,Language
+E0970,Guide & instructor
+E0990,Guide & instructor
+E0991,Meeting point & pickup
+E1017,Time slot & capacity
+E1018,Meeting point & pickup
+E1039,Weather & cancellation
+E1040,Time slot & capacity
+E1041,Meeting point & pickup
+E1042,Weather & cancellation
+E1043,Price & value
+E1044,Weather & cancellation
+E1045,Time slot & capacity
+E1066,Not as described
+E1094,Time slot & capacity
+E1095,Booking & redemption
+E1125,Not as described
+E1126,Guide & instructor
+E1151,Meeting point & pickup
+E1152,Weather & cancellation
+E1153,Meeting point & pickup
+E1154,Guide & instructor
+E1181,Time slot & capacity
+E1182,Time slot & capacity
+E1183,Meeting point & pickup
+E1184,Weather & cancellation
+E1185,Meeting point & pickup
+E1186,Price & value
+E1212,Meeting point & pickup
+E1213,Not as described
+E1214,Not as described
+E1215,Guide & instructor
+E1216,Meeting point & pickup
+E1217,Booking & redemption
+E1218,Meeting point & pickup
+E1244,Meeting point & pickup
+E1245,Weather & cancellation
+E1246,Price & value
+E1275,Time slot & capacity
+E1276,Price & value
+E1277,Price & value
+E1278,Guide & instructor
+E1302,Meeting point & pickup
+E1323,Price & value
+E1340,Time slot & capacity
+E1341,Booking & redemption
+E1362,Booking & redemption
+E1363,Booking & redemption
+E1364,Time slot & capacity
+E1365,Meeting point & pickup
+E1387,Not as described
+E1388,Meeting point & pickup
+E1389,Price & value
+E1390,Language
+E1414,Booking & redemption
+E1435,Price & value
+E1436,Price & value
+E1457,Booking & redemption
+E1458,Time slot & capacity
+E1476,Not as described
+E1477,Weather & cancellation
+E1494,Guide & instructor
+E1495,Meeting point & pickup
+E1515,Time slot & capacity
+E1535,Booking & redemption
+E1536,Price & value
+E1557,Language
+E1558,Language
+E1559,Price & value
+E1566,Price & value
+E1580,Price & value
+E1581,Not as described
+E1582,Not as described
+E1583,Not as described
+E1584,Not as described
+E1608,Meeting point & pickup
+E1609,Guide & instructor
+E1610,Time slot & capacity
+E1611,Language
+E1612,Time slot & capacity
+E1613,Language
+E1614,Language
+E1615,Language
+E1634,Time slot & capacity
+E1635,Language
+E1636,Price & value
+E1637,Language
+E1638,Language
+E1665,Time slot & capacity
+E1666,Time slot & capacity
+E1667,Booking & redemption
+E1668,Language
+E1669,Booking & redemption
+E1670,Language
+E1671,Language
+E1691,Not as described
+E1692,Not as described
+E1693,Guide & instructor
+E1694,Language
+E1695,Language
+E1718,Time slot & capacity
+E1719,Booking & redemption
+E1720,Language
+E1721,Not as described
+E1722,Language
+E1723,Language
+E1750,Time slot & capacity
+E1751,Price & value
+E1752,Booking & redemption
+E1753,Not as described
+E1754,Language
+E1755,Language
+E1762,Booking & redemption
+E1788,Time slot & capacity
+E1796,Not as described
+E1825,Not as described
+E1826,Not as described
+E1827,Booking & redemption
+E1842,Booking & redemption
+E1859,Language
+E1860,Language
+E1861,Meeting point & pickup
+E1876,Booking & redemption
+E1891,Booking & redemption
+E1914,Time slot & capacity
+E1927,Language
+E1928,Language
+E1946,Time slot & capacity
+E1962,Guide & instructor
+E1974,Not as described
+E1985,Not as described
+E1986,Booking & redemption
+E1987,Price & value
+E1998,Language
+E1999,Meeting point & pickup
+E2000,Price & value
+E2029,Booking & redemption
+E2030,Booking & redemption
+E2031,Guide & instructor
+E2032,Time slot & capacity
+E2052,Price & value
+E2093,Booking & redemption
+E2114,Booking & redemption
+E2115,Price & value
+E2116,Time slot & capacity
+E2138,Price & value
+E2151,Not as described
+E2161,Booking & redemption
+E2162,Booking & redemption
+E2163,Booking & redemption
+E2164,Booking & redemption
+E2165,Time slot & capacity
+E2175,Time slot & capacity
+E2176,Booking & redemption
+E2202,Time slot & capacity
+E2203,Time slot & capacity
+E2212,Price & value
+E2213,Time slot & capacity
