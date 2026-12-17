@@ -64,7 +64,9 @@ Limits: review counts are not booking counts, reviewers are not a random sample 
 
 | File | What it does |
 |---|---|
-| `app.py` | The Streamlit web app |
+| `app.py` | The Streamlit web app (Traditional Chinese and English) |
+| `ui_text.py` | Interface text in both languages |
+| `.streamlit/config.toml` | Theme |
 | `triage.py` | Classification, routing, spike detection, merchant health, accuracy |
 | `playbooks.py` | Action and merchant message for each issue type |
 | `report.py` | Weekly report: runs the workflow and sends the result |

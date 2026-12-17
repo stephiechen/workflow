@@ -111,19 +111,21 @@ def get(issue_type: str) -> dict[str, str]:
     return PLAYBOOKS.get(issue_type, GENERIC)
 
 
-def ticket(merchant_row: pd.Series, reviews: pd.DataFrame, n_examples: int = 3) -> str:
+def ticket(merchant_row: pd.Series, reviews: pd.DataFrame, n_examples: int = 3, level: int = 2,
+           title: bool = True, summary: bool = True) -> str:
     """Build a Markdown action ticket for one merchant from its health row and its negative reviews."""
     m = merchant_row["merchant"]
     activity = merchant_row.get("activity") or "your activity"
     g = reviews[reviews["merchant"] == m]
     counts = g["issue_type"].value_counts()
     where = ", ".join(x for x in (merchant_row.get("category", ""), merchant_row.get("location", "")) if x and x != m)
-    lines = [
-        f"## {m} — {merchant_row['status']}",
+    h = "#" * level
+    lines = ([f"{h} {m} — {merchant_row['status']}"] if title else []) + ([
         f"- Activity: {merchant_row.get('activity') or '—'}" + (f" ({where})" if where else ""),
         f"- Why flagged: {merchant_row.get('why') or '—'}",
         f"- Owner: {merchant_row.get('owner', '')}",
         "",
+    ] if summary else []) + [
         "| Issue type | Reviews |",
         "|---|---|",
     ] + [f"| {k} | {v} |" for k, v in counts.items()]
@@ -135,7 +137,7 @@ def ticket(merchant_row: pd.Series, reviews: pd.DataFrame, n_examples: int = 3) 
         examples = g[g["issue_type"] == issue].sort_values("date", ascending=False)["text"].drop_duplicates().head(n_examples)
         lines += [
             "",
-            f"### {issue} ({n})",
+            f"{h}# {issue} ({n})",
             f"**Action:** {pb['action']}",
             f"**行動：** {pb['action_zh']}",
             "",
