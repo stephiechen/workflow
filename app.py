@@ -9,6 +9,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+import bd_view
 import playbooks
 import triage
 from ui_text import COLUMNS_ZH, issue, secs, status, t, why
@@ -247,8 +248,13 @@ def fold_issues(df: pd.DataFrame, keep: list[str]) -> pd.Series:
     return df["issue_type"].where(df["issue_type"].isin(keep), "Other")
 
 
-tab_h, tab_i, tab_q, tab_d, tab_s = st.tabs(
-    [t("tab_health", lang), t("tab_issues", lang), t("tab_quality", lang), t("tab_detail", lang), t("tab_settings", lang)])
+tab_h, tab_bd, tab_i, tab_q, tab_d, tab_s = st.tabs(
+    [t("tab_health", lang), t("tab_bd", lang), t("tab_issues", lang), t("tab_quality", lang), t("tab_detail", lang),
+     t("tab_settings", lang)])
+
+# ---------- BD operations ----------
+with tab_bd:
+    bd_view.render(lang)
 
 # ---------- Merchant health ----------
 with tab_h:

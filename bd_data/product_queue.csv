@@ -1,0 +1,10 @@
+Request,Merchants_Affected,Severity,Effort,Status,Safety_Related,Source
+接送地點欄位改為必填,9,4,S,In development,No,Meeting point & pickup
+促銷上架前自動檢查,18,3,M,Scheduled,No,Campaign governance
+商家改價自助介面,12,2,M,Scheduled,No,Requests: price change
+重複商家自動合併,6,2,L,To assess,No,Requests: duplicate merchants
+天候取消一鍵通知,5,2,S,To assess,No,Weather & cancellation
+商品頁多語系檢查,4,1,S,To assess,No,Language
+合約到期提醒,8,1,L,To assess,No,Requests: contract change
+評論自動翻譯,3,1,M,To assess,No,Language
+供給缺口週報,2,1,M,To assess,No,Supply scorecard

@@ -1,0 +1,19 @@
+Campaign_ID,Campaign,Merchant,Discount_Pct,Margin_Pct,Start_Date,End_Date,Status,Cancellation_Policy
+C-01,春季早鳥,Blue Reef Dive Center,20,18,2027-03-01,2027-04-30,Scheduled,Yes
+C-02,櫻花季和服,Sakura Kimono Rental,35,14,2027-03-20,2027-04-15,Scheduled,Yes
+C-03,京都料理體驗,Kyoto Home Cooking Class,25,8,2026-12-01,2027-01-31,Live,Yes
+C-04,暑假溯溪,Canyon Rush Adventures,15,22,2027-07-01,2027-08-31,Scheduled,Yes
+C-05,雪季早鳥,Hokkaido Snow School,40,13,2026-12-10,2027-02-28,Live,Yes
+C-06,秋季浮潛,Kerama Snorkel Tours,10,20,2026-10-01,2026-11-30,Live,Yes
+C-07,賞鯨季開跑,Okinawa Whale Watch,15,19,2027-01-05,2027-03-31,Scheduled,Yes
+C-08,年末夜遊,Chao Phraya Dinner Cruise,20,16,2026-12-01,2026-12-31,Live,Yes
+C-09,冬季溫泉,Beitou Hot Spring Spa,25,15,2026-12-01,2027-02-28,Live,Yes
+C-10,韓服跨年,Seoul Hanbok Studio,30,12,2026-12-20,2027-01-05,Scheduled,Yes
+C-11,美食夜市團,Seoul Night Food Tour,10,21,2026-11-15,2027-01-15,Live,Yes
+C-12,新年按摩,Bangkok Thai Massage House,20,17,2026-12-26,2027-01-10,Scheduled,Yes
+C-13,衝浪入門,Bali Surf Academy,15,18,2027-01-10,2027-03-31,Scheduled,Yes
+C-14,茶道體驗,Uji Tea Ceremony House,10,24,2026-11-01,2027-01-31,Live,Yes
+C-15,漢江夜景,Han River Cruise,20,14,2026-12-15,2027-02-15,Scheduled,Yes
+C-16,陶藝週末,Taipei Pottery Workshop,15,20,2026-12-05,2027-01-31,Live,Yes
+C-17,全票八折,Bangkok Hop-On Bus,20,13,2026-12-01,2027-03-31,Live,Yes
+C-18,一日遊早鳥,Kyoto Day Trip Express,10,19,2027-02-01,2027-04-30,Scheduled,Yes

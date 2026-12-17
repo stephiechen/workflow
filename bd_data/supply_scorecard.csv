@@ -1,0 +1,31 @@
+City,Category,Products,Bookable_Pct,Price_Index,Conversion_Pct
+Kyoto,Water activities,5,79,101,3.4
+Kyoto,Outdoor & sports,6,84,99,2.4
+Kyoto,Tours,14,86,98,2.1
+Kyoto,Cruises,4,80,104,4.8
+Kyoto,Cultural experiences,11,84,118,3.4
+Kyoto,Massages,6,82,102,3.9
+Taipei,Water activities,9,83,97,3.9
+Taipei,Outdoor & sports,10,81,96,4.5
+Taipei,Tours,11,85,99,3.6
+Taipei,Cruises,5,78,101,2.8
+Taipei,Cultural experiences,8,82,95,3.1
+Taipei,Massages,9,88,98,3.4
+Okinawa,Water activities,12,61,101,4.2
+Okinawa,Outdoor & sports,8,80,103,2.1
+Okinawa,Tours,9,83,100,3.1
+Okinawa,Cruises,6,79,99,4.8
+Okinawa,Cultural experiences,5,81,102,4.2
+Okinawa,Massages,5,84,97,2.1
+Seoul,Water activities,6,80,99,2.4
+Seoul,Outdoor & sports,3,79,98,2.4
+Seoul,Tours,13,87,97,4.2
+Seoul,Cruises,8,85,102,3.9
+Seoul,Cultural experiences,10,82,100,2.1
+Seoul,Massages,7,83,99,4.5
+Bangkok,Water activities,7,78,94,3.9
+Bangkok,Outdoor & sports,7,81,96,3.6
+Bangkok,Tours,15,86,95,2.1
+Bangkok,Cruises,9,84,98,3.1
+Bangkok,Cultural experiences,7,80,97,2.1
+Bangkok,Massages,12,89,93,4.8

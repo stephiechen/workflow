@@ -38,6 +38,7 @@ TEXT = {
     "open_ticket": {"en": "Open action ticket", "zh": "開啟行動單"},
     "download_tickets": {"en": "Download all action tickets", "zh": "下載全部行動單"},
     "tab_health": {"en": "Merchant health", "zh": "商家健康度"},
+    "tab_bd": {"en": "BD operations", "zh": "BD 營運"},
     "tab_issues": {"en": "Issues & trends", "zh": "議題與趨勢"},
     "tab_quality": {"en": "Accuracy", "zh": "準確率"},
     "tab_detail": {"en": "Reviews", "zh": "評論明細"},

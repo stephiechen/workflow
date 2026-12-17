@@ -1,0 +1,32 @@
+Issue_ID,Merchant,Issue_Type,Severity,Reported,Owner,Status,Resolution,Closed
+I-001,Blue Reef Dive Center,Meeting point & pickup,4,2026-10-11,Operations / Merchant,In progress,,
+I-002,Blue Reef Dive Center,Meeting point & pickup,4,2026-10-03,Operations / Merchant,Open,,
+I-003,Kyoto Day Trip Express,Meeting point & pickup,3,2026-10-01,Operations / Merchant,Closed,補上集合點照片、地圖定位與當日聯絡電話,2026-10-05
+I-004,Bangkok Hop-On Bus,Meeting point & pickup,3,2026-10-05,Operations / Merchant,Closed,補上集合點照片、地圖定位與當日聯絡電話,2026-10-11
+I-005,Seoul Night Food Tour,Meeting point & pickup,2,2026-11-08,Operations / Merchant,Closed,補上集合點照片、地圖定位與當日聯絡電話,2026-11-11
+I-006,Kerama Snorkel Tours,Meeting point & pickup,3,2026-11-13,Operations / Merchant,Closed,補上集合點照片、地圖定位與當日聯絡電話,2026-11-15
+I-007,Phuket ATV Trails,Meeting point & pickup,4,2026-10-09,Operations / Merchant,In progress,,
+I-008,Yangmingshan Hiking Co.,Meeting point & pickup,2,2026-10-24,Operations / Merchant,Closed,補上集合點照片、地圖定位與當日聯絡電話,2026-10-26
+I-009,Nusa Penida Boat Charter,Meeting point & pickup,3,2026-10-14,,Open,,
+I-010,Canyon Rush Adventures,Safety concern,5,2026-10-20,BD + Trust & Safety (escalate),In progress,,
+I-011,Canyon Rush Adventures,Safety concern,5,2026-11-04,BD + Trust & Safety (escalate),Open,,
+I-012,Sakura Kimono Rental,Booking & redemption,3,2026-11-01,Customer Service / Product,Closed,修正憑證同步，補發確認信並退款,2026-11-09
+I-013,Han River Cruise,Booking & redemption,4,2026-10-28,Customer Service / Product,In progress,,
+I-014,Beitou Hot Spring Spa,Booking & redemption,2,2026-11-03,Customer Service / Product,Closed,修正憑證同步，補發確認信並退款,2026-11-09
+I-015,Bangkok Thai Massage House,Booking & redemption,2,2026-10-29,Customer Service / Product,Closed,修正憑證同步，補發確認信並退款,2026-11-02
+I-016,Seoul Hanbok Studio,Booking & redemption,3,2026-10-23,Customer Service / Product,Closed,修正憑證同步，補發確認信並退款,2026-10-25
+I-017,Kyoto Home Cooking Class,Not as described,3,2026-10-19,Content / BD,In progress,,
+I-018,Kyoto Home Cooking Class,Not as described,3,2026-10-11,Content / BD,Open,,
+I-019,Chao Phraya Dinner Cruise,Not as described,2,2026-10-02,Content / BD,Closed,更新商品頁的時長、內容與照片,2026-10-08
+I-020,Ubud Wellness Spa,Not as described,2,2026-10-04,Content / BD,Closed,更新商品頁的時長、內容與照片,2026-10-10
+I-021,Okinawa Whale Watch,Weather & cancellation,3,2026-11-30,Operations / Customer Service,Closed,約定出團標準，商品頁寫明改期規則,2026-12-08
+I-022,Kerama Snorkel Tours,Weather & cancellation,3,2026-11-14,Operations / Customer Service,Closed,約定出團標準，商品頁寫明改期規則,2026-11-20
+I-023,Keelung Coast Kayak,Weather & cancellation,2,2026-11-23,Operations / Customer Service,Closed,約定出團標準，商品頁寫明改期規則,2026-11-30
+I-024,Bali Surf Academy,Weather & cancellation,2,2026-11-27,,Open,,
+I-025,Cebu Zipline Park,Guide & instructor,3,2026-10-13,BD (merchant quality),Closed,商家更換當班人員並加強訓練,2026-10-16
+I-026,Phuket Muay Thai Camp,Guide & instructor,2,2026-11-06,BD (merchant quality),Closed,商家更換當班人員並加強訓練,2026-11-15
+I-027,Hokkaido Snow School,Guide & instructor,3,2026-12-11,BD (merchant quality),In progress,,
+I-028,Uji Tea Ceremony House,Time slot & capacity,2,2026-12-07,Supply / Product (availability),Closed,修正系統名額設定,2026-12-13
+I-029,Taipei Pottery Workshop,Time slot & capacity,2,2026-11-27,Supply / Product (availability),Closed,修正系統名額設定,2026-12-02
+I-030,Sakura Kimono Rental,Language,2,2026-09-30,BD (merchant quality),In progress,,
+I-031,Bangkok Hop-On Bus,Price & value,1,2026-10-12,Pricing / BD,Closed,移除現場加收費用,2026-10-14
