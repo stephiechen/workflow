@@ -173,6 +173,55 @@ POS = [
     "Fun afternoon, the staff were helpful.",
 ]
 
+# Context added around each review so that reviews read differently from one another.
+# These lines are chosen with their own random generator (text_rng), so the counts,
+# issue types and planted patterns stay exactly as before. None of them contains a
+# keyword the classifier uses (checked by check_context() below).
+OPENERS_NEG = [
+    "", "", "", "Chose this for our anniversary.", "Came here with two kids.",
+    "Went with a group of friends.", "Our last day in {city}.", "First time trying {a}.",
+    "Picked this one after a friend recommended it.", "Travelled all the way to {city} for this.",
+    "Came on a {day} morning.", "Did this on a {day} afternoon.", "We were a family of {n}.",
+    "My parents were visiting {city}.", "Second time with this company.",
+]
+CLOSERS_NEG = [
+    "", "", "Really disappointing.", "Would not do it again.", "Ruined our day.",
+    "Hope they fix this.", "Such a shame because the scenery was nice.", "Two stars for effort.",
+    "Expected much better.", "Left very frustrated.", "We gave up and went back to the hotel early.",
+    "Please sort this out.", "Not the experience we hoped for in {city}.",
+]
+OPENERS_POS = [
+    "", "", "Chose this for our anniversary.", "Came here with two kids.", "Went with a group of friends.",
+    "Our last day in {city}.", "First time trying {a}.", "Came on a {day} morning.",
+]
+CLOSERS_POS = [
+    "", "", "Highlight of our trip to {city}.", "Already telling friends about it.",
+    "Thank you to the whole team.", "Would come back next year.", "Worth every minute.",
+]
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def decorate(core: str, activity: str, city: str, rng_t: random.Random, positive: bool = False) -> str:
+    """Add an opener and a closer, and vary the numbers in the core sentence."""
+    import re
+    core = re.sub(r"\b(30|40|45)\b", lambda m: str(int(m.group(1)) + rng_t.choice([-15, -10, -5, 0, 5, 10, 15])), core)
+    fill = {"a": activity.lower(), "city": city, "day": rng_t.choice(DAYS), "n": rng_t.choice([3, 4, 5, 6])}
+    opener = rng_t.choice(OPENERS_POS if positive else OPENERS_NEG).format(**fill)
+    closer = rng_t.choice(CLOSERS_POS if positive else CLOSERS_NEG).format(**fill)
+    return " ".join(x for x in (opener, core.format(**fill), closer) if x)
+
+
+def check_context() -> None:
+    """Make sure no added line would change how a review is classified."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    import triage
+    for line in OPENERS_NEG + CLOSERS_NEG + OPENERS_POS + CLOSERS_POS:
+        text = line.format(a="kayaking", city="Kyoto", day="Monday", n=4)
+        for tax in triage.TAXONOMIES.values():
+            assert triage.classify_rule(text, tax)[0] == "Other", (line, triage.classify_rule(text, tax))
+
+
 # Baseline mix of negative issue types by category (weights).
 BASE_MIX = {
     "Water activities": {"Meeting point & pickup": 3, "Weather & cancellation": 3, "Guide & instructor": 2,
@@ -214,6 +263,8 @@ def planted(merchant: str, category: str, city: str, month: str) -> list[tuple[s
 
 
 def main() -> None:
+    check_context()
+    rng_t = random.Random(11)
     reviews, labels, n = [], [], 0
     for merchant, category, activity, city, bookings in MERCHANTS:
         mix = BASE_MIX[category]
@@ -230,14 +281,14 @@ def main() -> None:
                 reviews.append({"Review_ID": f"E{n:04d}", "Rating": rng.choice([4, 5, 5]),
                                 "Date": f"{month}-{rng.randint(1, 28):02d}", "Merchant": merchant,
                                 "Category": category, "Activity": activity, "City": city,
-                                "Review_Text": rng.choice(POS).format(a=activity.lower())})
+                                "Review_Text": decorate(rng.choice(POS), activity, city, rng_t, positive=True)})
             for issue in negs:
                 n += 1
                 reviews.append({"Review_ID": f"E{n:04d}", "Rating": rng.choice([1, 1, 2]),
                                 "Date": f"{month}-{rng.randint(1, 28):02d}", "Merchant": merchant,
                                 "Category": category, "Activity": activity, "City": city,
-                                "Review_Text": rng.choice(HARD[issue] if rng.random() < 0.25 else NEG[issue]
-                                                          ).format(a=activity.lower())})
+                                "Review_Text": decorate(rng.choice(HARD[issue] if rng.random() < 0.25 else NEG[issue]),
+                                                       activity, city, rng_t)})
                 labels.append({"id": f"E{n:04d}", "label": issue})
 
     def write(name, rows):
