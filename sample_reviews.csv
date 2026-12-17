@@ -1,0 +1,42 @@
+Review_ID,Rating,Year_Month,Reviewer_Location,Review_Text,Branch
+S001,1,2019-1,Singapore,Way too expensive for what you get.,Universal Studios Japan
+S002,1,2019-1,Singapore,The park was so crowded we could barely walk.,Disneyland_HongKong
+S003,1,2019-1,Thailand,The shuttle from the station was late twice.,Disneyland_HongKong
+S004,1,2019-1,Taiwan,Lines were 90 minutes even with an express pass.,Disneyland_HongKong
+S005,1,2019-2,Singapore,Could not get a refund for the reservation we cancelled.,Universal Studios Japan
+S006,1,2019-2,Hong Kong,Food was cold and the restaurant queue for lunch was long.,Universal Studios Singapore
+S007,1,2019-2,Korea,Lines were 90 minutes even with an express pass.,Disneyland_HongKong
+S008,1,2019-2,Singapore,Far too many people on a public holiday.,Universal Studios Singapore
+S009,1,2019-3,Korea,Our online tickets would not scan at the gate.,Universal Studios Singapore
+S010,1,2019-3,Singapore,Staff were rude when we asked for help.,Universal Studios Singapore
+S011,1,2019-3,Thailand,"Packed from opening to close, very stressful with kids.",Universal Studios Singapore
+S012,2,2019-3,Korea,Lines were 90 minutes even with an express pass.,Universal Studios Singapore
+S013,1,2019-4,Hong Kong,Getting there by bus took forever and parking was a mess.,Universal Studios Singapore
+S014,2,2019-4,Singapore,"Not worth the money, everything is overpriced.",Universal Studios Japan
+S015,2,2019-4,Korea,Cast members seemed unhelpful and tired.,Disneyland_HongKong
+S016,1,2019-4,Singapore,Far too many people on a public holiday.,Disneyland_HongKong
+S017,2,2019-5,Taiwan,Could not get a refund for the reservation we cancelled.,Disneyland_HongKong
+S018,2,2019-5,Korea,Entry price keeps going up but the experience does not.,Universal Studios Japan
+S019,2,2019-5,Singapore,Far too many people on a public holiday.,Disneyland_HongKong
+S020,1,2019-5,Korea,The shuttle from the station was late twice.,Universal Studios Singapore
+S021,2,2019-6,Korea,Cast members seemed unhelpful and tired.,Universal Studios Japan
+S022,2,2019-6,Taiwan,Lines were 90 minutes even with an express pass.,Universal Studios Japan
+S023,1,2019-6,Singapore,Our online tickets would not scan at the gate.,Universal Studios Japan
+S024,1,2019-6,Hong Kong,"Not worth the money, everything is overpriced.",Disneyland_HongKong
+S025,2,2019-7,Taiwan,The queue for the main coaster never moved.,Universal Studios Japan
+S026,2,2019-7,Singapore,"Most of the day was spent waiting, not riding.",Disneyland_HongKong
+S027,2,2019-7,Singapore,"Most of the day was spent waiting, not riding.",Universal Studios Singapore
+S028,2,2019-7,Korea,Lines were 90 minutes even with an express pass.,Disneyland_HongKong
+S029,1,2019-7,Taiwan,The queue for the main coaster never moved.,Disneyland_HongKong
+S030,1,2019-7,Hong Kong,The park was so crowded we could barely walk.,Universal Studios Japan
+S031,1,2019-7,Korea,"Not worth the money, everything is overpriced.",Disneyland_HongKong
+S032,2,2019-8,Hong Kong,"Packed from opening to close, very stressful with kids.",Universal Studios Singapore
+S033,1,2019-8,Thailand,Traffic and parking ruined the morning.,Universal Studios Singapore
+S034,2,2019-8,Thailand,Snacks and drinks were poor quality.,Universal Studios Japan
+S035,1,2019-8,Thailand,Entry price keeps going up but the experience does not.,Universal Studios Japan
+S036,5,2019-1,Taiwan,"Amazing day, would come again!",Disneyland_HongKong
+S037,5,2019-2,Taiwan,"Amazing day, would come again!",Disneyland_HongKong
+S038,5,2019-8,Taiwan,"Amazing day, would come again!",Disneyland_HongKong
+S039,5,2019-2,Taiwan,"Amazing day, would come again!",Universal Studios Japan
+S040,5,2019-1,Taiwan,"Amazing day, would come again!",Disneyland_HongKong
+S041,5,2019-1,Taiwan,"Amazing day, would come again!",Universal Studios Singapore
