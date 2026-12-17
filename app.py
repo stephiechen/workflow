@@ -67,7 +67,12 @@ with st.sidebar:
     if src_key == "upload":
         uploads = st.file_uploader(t("sb_upload", lang), type="csv", accept_multiple_files=True)
         merchant_upload = st.file_uploader(t("sb_merchants", lang), type="csv", key="merchants")
-    tax_name = st.selectbox(t("sb_types", lang), list(triage.TAXONOMIES), index=1 if src_key == "parks" else 0)
+    # Sample data comes with its own issue types; only uploaded files let you choose.
+    if src_key == "upload":
+        tax_name = st.selectbox(t("sb_types", lang), list(triage.TAXONOMIES), help=t("sb_types_help", lang))
+    else:
+        tax_name = "Theme parks" if src_key == "parks" else "Experiences"
+        st.caption(t("sb_types_fixed", lang, name=t("tax_" + ("parks" if src_key == "parks" else "exp"), lang)))
     tax = triage.TAXONOMIES[tax_name]
 
     st.header(t("sb_filter", lang))
